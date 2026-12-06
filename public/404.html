@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shotokan Martial Art — Redirecting</title>
+    <script>
+      (function () {
+        var pathSegments = window.location.pathname.split('/').filter(Boolean);
+        // Preserve repository subpath on GitHub Pages project sites (e.g. /repo-name/)
+        var basePath =
+          window.location.hostname.endsWith('github.io') && pathSegments.length > 0
+            ? '/' + pathSegments[0] + '/'
+            : '/';
+        window.location.replace(basePath + window.location.hash);
+      })();
+    </script>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #080808;
+        color: #fdfdfd;
+        font-family: system-ui, -apple-system, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      a {
+        color: #ea4c1d;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Shotokan Martial Art</h1>
+      <p>Returning to the dojo home page…</p>
+      <p><a href="./">Continue to Shotokan Martial Art</a></p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Shotokan Martial Art",
+  "description": "Traditional Shotokan Karate, self-defence, and fitness academy in Central Delhi led by Shihan Vijay Kumar (6th Dan Black Belt, Grade A National Referee).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
